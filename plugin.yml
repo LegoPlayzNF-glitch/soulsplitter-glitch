@@ -1,0 +1,13 @@
+name: SoulsplitterGlitch
+version: 1.0.0
+main: me.soulsplitter.SoulsplitterGlitch
+api-version: '1.21'
+depend: [Citizens]
+commands:
+  soulsplitter:
+    description: Give yourself (or someone) the Soulsplitter Glitch sword
+    usage: /soulsplitter [player]
+    permission: soulsplitter.give
+permissions:
+  soulsplitter.give:
+    default: op
